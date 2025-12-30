@@ -1,0 +1,81 @@
+﻿
+> grand-collection@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.1 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 1785.5ms
+  Running TypeScript ...
+node.exe : Failed to 
+compile.
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Failed to    
+ compile.:String)     
+[], RemoteExcepti    
+on
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+./src/components/Produ
+ctCard.tsx:42:27
+Type error: Argument 
+of type 'import("C:/Us
+ers/User/.gemini/antig
+ravity/scratch/grand-c
+ollection/src/componen
+ts/ProductCard").Produ
+ct' is not assignable 
+to parameter of type '
+import("C:/Users/User/
+.gemini/antigravity/sc
+ratch/grand-collection
+/src/types/index").Pro
+duct'.
+  Types of property 
+'gender' are 
+incompatible.
+    Type 'string | 
+undefined' is not 
+assignable to type 
+'"Women" | "Men"'.
+      Type 
+'undefined' is not 
+assignable to type 
+'"Women" | "Men"'.
+
+[0m [90m 40 |[39m  
+           removeFromW
+ishlist(product[33m.
+[39mid)[33m;[39m
+ [90m 41 |[39m      
+   } [36melse[39m {
+[31m[1m>[22m[39m[
+90m 42 |[39m         
+    addToWishlist(prod
+uct)[33m;[39m
+ [90m    |[39m      
+                     
+[31m[1m^[22m[39m
+ [90m 43 |[39m      
+   }
+ [90m 44 |[39m     
+}[33m;[39m
+ [90m 45 |[39m[0m
+Next.js build worker 
+exited with code: 1 
+and signal: null
+
